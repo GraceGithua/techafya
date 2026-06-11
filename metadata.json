@@ -1,0 +1,6 @@
+{
+  "name": "AfyaTech Hospital Management System",
+  "description": "A complete Hospital Management System called AfyaTech, featuring deep client-side relational storage persistence, multi-role workflows, analytics charts, dynamic referral schedules, automatic vital sign alerts, and integrated PostgreSQL/Supabase code hubs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
